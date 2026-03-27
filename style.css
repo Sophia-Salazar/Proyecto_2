@@ -1,0 +1,36 @@
+body {
+  font-family: system-ui;
+  background: pink;
+  color: purple;
+  text-align: center;
+}
+h1{
+  color: purple;
+  border-style: solid;
+  border-color: white;
+  border-width:2px;
+  padding: 10px;
+}
+#CartoonName {
+  text-decoration: underline;
+  font-size: 40px;
+}
+a{
+  color:white;
+  font-size:20px;
+  border-style: solid;
+  border-width: 2px;
+  padding: 10px;
+  border-radius: 20px;
+}
+p{
+  color: darkred;
+  word-spacing: 18px;
+  font-variant: small-caps;
+  font-size: 20px;
+  font-family: Arial;
+}
+.more_about_cartoon{
+  color: darkblue;
+  font-size: 18px;
+}
